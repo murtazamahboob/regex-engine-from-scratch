@@ -123,7 +123,7 @@ CLI behaviour, and deterministic DOT/SVG export.
   per-start simulation itself is linear in the text.
 - The SVG layout is a simple BFS-column layout for small NFAs,
   not a general graph-layout algorithm.
-  ```
+```
 
 ## License
 
