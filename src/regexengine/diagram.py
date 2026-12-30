@@ -52,7 +52,7 @@ def to_svg(nfa: NFA, pattern: str) -> str:
     while queue:
         state = queue.popleft()
         neighbours = [t for t, _ in nfa.states[state].eps]
-        neighbours += [t for t, _ in nfa.states[state].trans]
+        neighbours += [t for _, t in nfa.states[state].trans]
         for target in neighbours:
             if target not in depth:
                 depth[target] = depth[state] + 1
