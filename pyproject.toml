@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "regex-engine-from-scratch"
+version = "1.0.0"
+description = "A regular-expression engine from scratch: Thompson NFA construction with epsilon-closure simulation (linear-time matching, no backtracking), a naive backtracking matcher as an honest baseline, group spans, a grep-style CLI over fictional logs, and NFA to DOT/SVG export. Standard library only, fully offline, deterministic."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+regexengine = "regexengine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
